@@ -1,9 +1,9 @@
 # Team Collab
 
-Este é o meu primeiro projeto colaborativo com Git e GitHub.
-O objetivo é praticar branches, commits, push e Pull Requests.
+This is my first collaborative project using Git and GitHub.
+The goal is to practice branches, commits, push commands, and Pull Requests.
 
-## Membros do grupo
+## Group Members
 
 - José
 - Laura
